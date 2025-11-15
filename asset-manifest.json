@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/Vadank_Website/static/css/main.4ba65a55.css",
+    "main.js": "/Vadank_Website/static/js/main.b20d6bc6.js",
+    "static/js/453.6264690d.chunk.js": "/Vadank_Website/static/js/453.6264690d.chunk.js",
+    "static/media/Vadank.jpeg": "/Vadank_Website/static/media/Vadank.e0d278c83340696e22c3.jpeg",
+    "index.html": "/Vadank_Website/index.html",
+    "main.4ba65a55.css.map": "/Vadank_Website/static/css/main.4ba65a55.css.map",
+    "main.b20d6bc6.js.map": "/Vadank_Website/static/js/main.b20d6bc6.js.map",
+    "453.6264690d.chunk.js.map": "/Vadank_Website/static/js/453.6264690d.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.4ba65a55.css",
+    "static/js/main.b20d6bc6.js"
+  ]
+}
